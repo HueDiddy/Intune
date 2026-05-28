@@ -1,4 +1,4 @@
-﻿# Nitro PDF Pro 14 (MSI) - Dynamic download + install (Datto RMM)
+﻿# Nitro PDF Pro 14 (MSI) - Dynamic download + install 
 
 $ErrorActionPreference = "Stop"
 
